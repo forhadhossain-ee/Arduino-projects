@@ -7,8 +7,8 @@ This repository contains mini Arduino projects to learn real-world embedded prog
 2. LED blink variations
 3. Sensor reading with analog input
 4. Sensor array data capture
-5. (More coming soon…)
-
+5. Add your own Arduino project
+   
 ## How to Use
 Each folder contains:
 - `.ino` Arduino sketch
