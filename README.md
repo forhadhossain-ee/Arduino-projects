@@ -1,21 +1,23 @@
 # Arduino Projects
 
-This repository contains mini Arduino projects to learn real-world embedded programming, electronics fundamentals, and data handling for Electrical Engineering students.
+Small embedded-programming and electronics learning projects for Electrical Engineering.
 
-## Projects Included
-1. Button → LED control
-2. LED blink variations
-3. Sensor reading with analog input
-4. Sensor array data capture
-5. (More coming soon…)
+## Available project
 
-## How to Use
-Each folder contains:
-- `.ino` Arduino sketch
-- brief explanation
-- wiring diagram or pin info
+- [01_button_led](01_button_led/) — button and LED control exercise.
 
-## About
-Created by **Forhad (forhad-ee)**  
-Electrical Engineering student researching embedded systems and energy systems.
+## Learning roadmap
 
+The following topics are planned learning areas, not claims of completed projects in this repository:
+
+- LED blink variations
+- Analog sensor readings
+- Sensor array data capture
+
+## Project documentation standard
+
+For each future project, include the actual Arduino sketch, supported board and components, pin connections or wiring diagram, run instructions, and test observations. Distinguish simulated behavior from physical hardware testing. Avoid claiming verification before it has been performed.
+
+## Author
+
+[Forhad Hossain](https://github.com/forhadhossain-ee) · Electrical Engineering student · [Portfolio](https://forhadhossain.me/)
